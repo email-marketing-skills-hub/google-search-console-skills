@@ -1,0 +1,26 @@
+{
+  "name": "google-search-console-skills",
+  "displayName": "Google Search Console – Automations.app",
+  "version": "1.0.0",
+  "description": "12 read-only Search Console skills for SEO reporting, click-drop diagnosis, CTR opportunities, URL inspection, indexing and sitemaps.",
+  "author": {
+    "name": "Automations.app",
+    "url": "https://automations.app/"
+  },
+  "homepage": "https://automations.app/",
+  "supportUrl": "https://automations.app/",
+  "icon": "./.claude-plugin/icon.png",
+  "license": "MIT",
+  "keywords": [
+    "Google Search Console",
+    "GSC",
+    "SEO",
+    "Search Analytics",
+    "organic search",
+    "CTR",
+    "URL Inspection",
+    "page indexing",
+    "sitemaps",
+    "Search Console API"
+  ]
+}
