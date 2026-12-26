@@ -6,6 +6,8 @@
 
 [Automations.app](https://automations.app/) · [MIT License](LICENSE)
 
+**[Connect Google Search Console to Automations.app](https://automations.app/data-sources/google-search-console/)** · Connect your account for more accurate, data-backed insights and reports in Claude when your workspace agent access is enabled and the requested report is supported. You can still use authorized exports if you prefer.
+
 12 read-only Search Console skills for SEO reporting, click-drop diagnosis, CTR opportunities, URL inspection, indexing and sitemaps. Use an export, a sanitized screenshot, or a read-only connector already authorized for your property. These are analysis workflows, not a live connector, rank tracker, or publishing tool. No Google account is required to use them with exports, and the pack does not request indexing, submit sitemaps, edit your site, or change Google permissions.
 
 ## Install

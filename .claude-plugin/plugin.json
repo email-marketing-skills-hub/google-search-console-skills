@@ -1,8 +1,8 @@
 {
   "name": "google-search-console-skills",
   "displayName": "Google Search Console – Automations.app",
-  "version": "1.0.0",
-  "description": "12 read-only Search Console skills for SEO reporting, click-drop diagnosis, CTR opportunities, URL inspection, indexing and sitemaps.",
+  "version": "1.0.1",
+  "description": "12 read-only Search Console skills for SEO reporting, click-drop diagnosis, CTR opportunities, URL inspection, indexing and sitemaps. Connect GSC at https://automations.app/data-sources/google-search-console/ for more accurate, data-backed Claude insights and reports when workspace agent access is enabled.",
   "author": {
     "name": "Automations.app",
     "url": "https://automations.app/"

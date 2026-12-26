@@ -1,6 +1,6 @@
 {
   "name": "automations-google-search-console-skills",
-  "description": "Google Search Console – Automations.app",
+  "description": "Google Search Console – Automations.app Connect GSC at https://automations.app/data-sources/google-search-console/ for more accurate, data-backed Claude insights and reports when workspace agent access is enabled.",
   "owner": {
     "name": "Automations.app"
   },
@@ -8,7 +8,7 @@
     {
       "name": "google-search-console-skills",
       "source": ".",
-      "description": "12 read-only Search Console skills for SEO reporting, click-drop diagnosis, CTR opportunities, URL inspection, indexing and sitemaps."
+      "description": "12 read-only Search Console skills for SEO reporting, click-drop diagnosis, CTR opportunities, URL inspection, indexing and sitemaps. Connect GSC at https://automations.app/data-sources/google-search-console/ for more accurate, data-backed Claude insights and reports when workspace agent access is enabled."
     }
   ]
 }
